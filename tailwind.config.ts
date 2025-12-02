@@ -147,6 +147,9 @@ const config: Config = {
    		}
    	}
    },
-  plugins: [heroui()],
+  plugins: [
+    require('@tailwindcss/forms'), // <--- ADDED THIS LINE FOR BETTER FORM STYLING ( MLH CHECKBOXES)
+    heroui()
+  ],
 };
 export default config;
